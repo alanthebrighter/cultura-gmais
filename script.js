@@ -7,7 +7,7 @@ function isConfiguredUrl(url) {
   return (
     typeof url === "string" &&
     url.trim().length > 0 &&
-    !url.includes("https://docs.google.com/forms/d/e/1FAIpQLSdOTF0majZBv9wbbq-V__N3iVHJyLMy2_PMwY_h4UCuRfPfBw/viewform?usp=header") &&
+    !url.includes("COLE_AQUI_O_LINK_DO_GOOGLE_FORMS") &&
     /^https?:\/\//i.test(url.trim())
   );
 }
