@@ -1,13 +1,13 @@
 // Cole aqui o link real do Google Forms criado para o projeto Cultura G+.
 const CONFIG = {
-  formUrl: "COLE_AQUI_O_LINK_DO_GOOGLE_FORMS",
+  formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdOTF0majZBv9wbbq-V__N3iVHJyLMy2_PMwY_h4UCuRfPfBw/viewform?usp=header",
 };
 
 function isConfiguredUrl(url) {
   return (
     typeof url === "string" &&
     url.trim().length > 0 &&
-    !url.includes("COLE_AQUI_O_LINK_DO_GOOGLE_FORMS") &&
+    !url.includes("https://docs.google.com/forms/d/e/1FAIpQLSdOTF0majZBv9wbbq-V__N3iVHJyLMy2_PMwY_h4UCuRfPfBw/viewform?usp=header") &&
     /^https?:\/\//i.test(url.trim())
   );
 }
