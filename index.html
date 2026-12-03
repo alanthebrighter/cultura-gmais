@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cultura G+: cadastro e divulgação cultural</title>
+  <meta
+    name="description"
+    content="Canal gratuito para artistas, bandas, grupos e organizadores enviarem dados de divulgação cultural para o portal G+."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Cultura g+, início">
+        <span class="brand-badge" aria-hidden="true"><span class="logo-g">g</span><span class="logo-plus">+</span></span>
+        <span class="brand-name">Cultura g+</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#categorias">Categorias</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#requisitos">O que preparar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Divulgação cultural gratuita</p>
+        <h1>Envie seu trabalho artístico ou evento para o G+</h1>
+        <p class="hero-subtitle">
+          Artistas, bandas, coletivos e organizadores da cidade podem mandar suas informações por aqui para divulgação nos canais do G+.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-register-btn>
+            Cadastrar artista ou evento
+          </button>
+          <button type="button" class="btn btn-secondary" id="copy-link-btn">
+            Copiar link de cadastro
+          </button>
+        </div>
+
+        <p
+          class="status-feedback"
+          id="action-feedback"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
+      </div>
+    </section>
+
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section-header">
+          <h2>Quem pode se cadastrar</h2>
+          <p>O cadastro aceita projetos independentes, grupos comunitários e eventos culturais da região.</p>
+        </div>
+        <div class="grid-cards">
+          <article class="card">
+            <h3>Música e bandas</h3>
+            <p>Cantores, duplas, bandas autorais, corais, fanfarras e apresentações musicais.</p>
+          </article>
+          <article class="card">
+            <h3>Teatro e dança</h3>
+            <p>Companhias, espetáculos, mostras cênicas, grupos folclóricos e oficinas.</p>
+          </article>
+          <article class="card">
+            <h3>Artesanato e artes visuais</h3>
+            <p>Feiras, coletivos de artesãos, exposições, fotografia, pintura e escultura.</p>
+          </article>
+          <article class="card">
+            <h3>Literatura e eventos</h3>
+            <p>Lançamentos de livros, saraus, cineclubes, festivais e encontros culturais.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="como-funciona">
+      <div class="container">
+        <div class="section-header">
+          <h2>Como funciona</h2>
+          <p>Você preenche o formulário pelo celular ou computador em poucos minutos.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Envie os dados</h3>
+            <p>Preencha as informações básicas do artista, grupo ou evento cultural no formulário.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Conferência da equipe</h3>
+            <p>A redação do G+ recebe os dados na planilha, revisa o material e agenda a publicação.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Publicação gratuita</h3>
+            <p>O projeto ou evento sai na agenda e nas redes do G+ para alcançar o público local.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="requisitos">
+      <div class="container">
+        <div class="section-header">
+          <h2>O que separar antes de preencher</h2>
+          <p>Tenha estes 10 itens à mão para mandar o cadastro completo de uma vez:</p>
+        </div>
+        <div class="checklist-box">
+          <ul class="checklist">
+            <li>Tipo de cadastro, se é artista, grupo cultural ou evento.</li>
+            <li>Nome do artista, banda, coletivo ou evento.</li>
+            <li>Categoria cultural (música, teatro, dança, artesanato, artes visuais, literatura ou outro).</li>
+            <li>Cidade e bairro de atuação ou realização.</li>
+            <li>Data, horário e local, apenas quando for evento cultural.</li>
+            <li>Descrição ou release curto (até 500 caracteres) pronto para publicação.</li>
+            <li>Link de rede social ou portfólio (Instagram, YouTube, Spotify ou site).</li>
+            <li>Link aberto de foto ou arte de divulgação (Google Drive, Instagram ou site).</li>
+            <li>Nome do responsável e WhatsApp ou e-mail para contato da redação.</li>
+            <li>Confirmação autorizando o G+ a publicar o material gratuitamente.</li>
+          </ul>
+          <div class="checklist-cta">
+            <button type="button" class="btn btn-primary" data-register-btn>
+              Ir para o formulário de cadastro
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Cultura G+</strong>, canal comunitário de cadastro e divulgação cultural.
+      </p>
+      <p class="footer-credit">
+        Projeto de Extensão II do curso de Bacharelado em Sistemas de Informação.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
